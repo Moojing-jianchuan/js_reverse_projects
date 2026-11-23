@@ -1,0 +1,928 @@
+{
+  "thrown": "func.apply is not a function",
+  "fail": [
+    {
+      "pc": 62,
+      "refKey": "fbejkbakrbadskfe",
+      "refFlag": 1,
+      "refOwnerIsWin": true,
+      "argc": 0,
+      "refMk": {
+        "pc": 25,
+        "isMain": false,
+        "row": [
+          33,
+          0,
+          4,
+          0,
+          1
+        ]
+      },
+      "stackLen": 0,
+      "poolOfKey": null
+    }
+  ],
+  "calls": [
+    {
+      "pc": 1079,
+      "isMain": true,
+      "row": [
+        24,
+        6,
+        94,
+        0,
+        5
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 0
+    },
+    {
+      "pc": 222,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        103,
+        0,
+        6
+      ],
+      "key": "bind",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 1
+    },
+    {
+      "pc": 313,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        1
+      ],
+      "key": "bind",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 328,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        103,
+        0,
+        5
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 1
+    },
+    {
+      "pc": 341,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        103,
+        0,
+        3
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 1
+    },
+    {
+      "pc": 358,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        103,
+        0,
+        2
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 1
+    },
+    {
+      "pc": 372,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        103,
+        0,
+        3
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 1
+    },
+    {
+      "pc": 386,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        103,
+        0,
+        1
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 1
+    },
+    {
+      "pc": 403,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        103,
+        0,
+        5
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 1
+    },
+    {
+      "pc": 423,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        103,
+        0,
+        8
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 1
+    },
+    {
+      "pc": 440,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        103,
+        0,
+        6
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 1
+    },
+    {
+      "pc": 461,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        103,
+        0,
+        9
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 1
+    },
+    {
+      "pc": 478,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        103,
+        0,
+        1
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 1
+    },
+    {
+      "pc": 499,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        2
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 523,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        103,
+        0,
+        3
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 1
+    },
+    {
+      "pc": 540,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        103,
+        0,
+        0
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 1
+    },
+    {
+      "pc": 557,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        103,
+        0,
+        7
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 1
+    },
+    {
+      "pc": 606,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        1
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 629,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        6
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 1174,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        9
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 1174,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        9
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 1174,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        9
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 1174,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        9
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 1174,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        9
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 1174,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        9
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 1174,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        9
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 1105,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        142,
+        0,
+        4
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 3
+    },
+    {
+      "pc": 1115,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        9
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 1174,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        9
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 1174,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        9
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 889,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        142,
+        0,
+        7
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 3
+    },
+    {
+      "pc": 64,
+      "isMain": false,
+      "row": [
+        33,
+        0,
+        9,
+        0,
+        5
+      ],
+      "key": "createElement",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 1
+    },
+    {
+      "pc": 122,
+      "isMain": false,
+      "row": [
+        33,
+        0,
+        9,
+        0,
+        5
+      ],
+      "key": "appendChild",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 1
+    },
+    {
+      "pc": 153,
+      "isMain": false,
+      "row": [
+        33,
+        0,
+        9,
+        0,
+        5
+      ],
+      "key": "remove",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 0
+    },
+    {
+      "pc": 899,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        4
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 1174,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        9
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 1174,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        9
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 1174,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        9
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 1174,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        9
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 1174,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        9
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 1174,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        9
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 1174,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        9
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 839,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        142,
+        0,
+        2
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 3
+    },
+    {
+      "pc": 64,
+      "isMain": false,
+      "row": [
+        33,
+        0,
+        3,
+        0,
+        1
+      ],
+      "key": "createElement",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 1
+    },
+    {
+      "pc": 85,
+      "isMain": false,
+      "row": [
+        33,
+        0,
+        3,
+        0,
+        1
+      ],
+      "key": "createElement",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 1
+    },
+    {
+      "pc": 102,
+      "isMain": false,
+      "row": [
+        33,
+        0,
+        3,
+        0,
+        1
+      ],
+      "key": "appendChild",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 1
+    },
+    {
+      "pc": 118,
+      "isMain": false,
+      "row": [
+        33,
+        0,
+        3,
+        0,
+        1
+      ],
+      "key": "appendChild",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 1
+    },
+    {
+      "pc": 849,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        6
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 1174,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        9
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 1174,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        9
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 1174,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        9
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 1174,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        9
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 1174,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        9
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 1174,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        9
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 1174,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        9
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 1174,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        9
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 1030,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        142,
+        0,
+        8
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 3
+    },
+    {
+      "pc": 61,
+      "isMain": false,
+      "row": [
+        33,
+        0,
+        8,
+        0,
+        2
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 1
+    },
+    {
+      "pc": 88,
+      "isMain": false,
+      "row": [
+        33,
+        0,
+        8,
+        0,
+        2
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    },
+    {
+      "pc": 1040,
+      "isMain": false,
+      "row": [
+        24,
+        6,
+        106,
+        0,
+        5
+      ],
+      "key": "undefined",
+      "ownerWin": false,
+      "ok": true,
+      "argc": 2
+    }
+  ],
+  "callCount": 520
+}

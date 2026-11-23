@@ -1,0 +1,227 @@
+[
+  {
+    "name": "scripting_mnsv2",
+    "thrown": "func.apply is not a function",
+    "fail": [
+      {
+        "op": 24,
+        "row": [
+          24,
+          6,
+          94,
+          0,
+          6
+        ],
+        "key": "fbejkbakrbadskfe",
+        "ownerWin": true,
+        "flag": "_ace_0d6ab=1",
+        "argc": 0,
+        "fields": "_ace_45681:number,_ace_72e9:object,_ace_79887:string,_ace_0d6ab:number"
+      }
+    ],
+    "callCount": 524,
+    "okCount": 523,
+    "keys": [
+      "<nonstring>",
+      "bind",
+      "createElement",
+      "appendChild",
+      "remove",
+      "getOwnPropertyNames",
+      "join",
+      "indexOf",
+      "toString",
+      "getAttribute",
+      "keys",
+      "concat",
+      "match",
+      "toLowerCase",
+      "getOwnPropertyDescriptor",
+      "fbejkbakrbadskfe",
+      "test",
+      "Image",
+      "push",
+      "call"
+    ]
+  },
+  {
+    "name": "scripting_sign",
+    "thrown": "func.apply is not a function",
+    "fail": [
+      {
+        "op": 24,
+        "row": [
+          24,
+          6,
+          94,
+          0,
+          5
+        ],
+        "key": "fbejkbakrbadskfe",
+        "ownerWin": true,
+        "flag": "_ace_ee490=1",
+        "argc": 0,
+        "fields": "_ace_c7d2c:number,_ace_ca148:object,_ace_d4a38:string,_ace_ee490:number"
+      }
+    ],
+    "callCount": 524,
+    "okCount": 523,
+    "keys": [
+      "<nonstring>",
+      "bind",
+      "fbejkbakrbadskfe",
+      "test",
+      "createElement",
+      "appendChild",
+      "remove",
+      "getOwnPropertyNames",
+      "join",
+      "indexOf",
+      "toString",
+      "getAttribute",
+      "keys",
+      "concat",
+      "match",
+      "toLowerCase",
+      "getOwnPropertyDescriptor",
+      "Image",
+      "push",
+      "call"
+    ]
+  },
+  {
+    "name": "scripting_mns",
+    "thrown": "func.apply is not a function",
+    "fail": [
+      {
+        "op": 24,
+        "row": [
+          24,
+          6,
+          94,
+          0,
+          0
+        ],
+        "key": "fbejkbakrbadskfe",
+        "ownerWin": true,
+        "flag": "_sabo_0b137=1",
+        "argc": 0,
+        "fields": "_sabo_7d656:number,_sabo_b4ecc:object,_sabo_9cc9c:string,_sabo_0b137:number"
+      }
+    ],
+    "callCount": 524,
+    "okCount": 523,
+    "keys": [
+      "<nonstring>",
+      "bind",
+      "createElement",
+      "appendChild",
+      "remove",
+      "getOwnPropertyNames",
+      "join",
+      "indexOf",
+      "toString",
+      "getAttribute",
+      "keys",
+      "concat",
+      "match",
+      "toLowerCase",
+      "getOwnPropertyDescriptor",
+      "fbejkbakrbadskfe",
+      "test",
+      "Image",
+      "push",
+      "call"
+    ]
+  },
+  {
+    "name": "scripting_sdt",
+    "thrown": "func.apply is not a function",
+    "fail": [
+      {
+        "op": 24,
+        "row": [
+          24,
+          6,
+          94,
+          0,
+          9
+        ],
+        "key": "fbejkbakrbadskfe",
+        "ownerWin": true,
+        "flag": "_ace_17beb=1",
+        "argc": 0,
+        "fields": "_ace_3b46:number,_ace_5e63:object,_ace_297a:string,_ace_17beb:number"
+      }
+    ],
+    "callCount": 524,
+    "okCount": 523,
+    "keys": [
+      "<nonstring>",
+      "bind",
+      "createElement",
+      "appendChild",
+      "remove",
+      "Image",
+      "keys",
+      "getOwnPropertyNames",
+      "join",
+      "indexOf",
+      "toString",
+      "getAttribute",
+      "concat",
+      "match",
+      "toLowerCase",
+      "getOwnPropertyDescriptor",
+      "fbejkbakrbadskfe",
+      "test",
+      "push",
+      "call"
+    ]
+  },
+  {
+    "name": "scripting_fingerprint",
+    "thrown": "func.apply is not a function",
+    "fail": [
+      {
+        "op": 24,
+        "row": [
+          24,
+          6,
+          94,
+          0,
+          1
+        ],
+        "key": "fbejkbakrbadskfe",
+        "ownerWin": true,
+        "flag": "_ace_17696=1",
+        "argc": 0,
+        "fields": "_ace_5817:number,_ace_71b83:object,_ace_de1:string,_ace_17696:number"
+      }
+    ],
+    "callCount": 524,
+    "okCount": 523,
+    "keys": [
+      "<nonstring>",
+      "bind",
+      "createElement",
+      "appendChild",
+      "remove",
+      "Image",
+      "keys",
+      "fbejkbakrbadskfe",
+      "test",
+      "getOwnPropertyNames",
+      "join",
+      "indexOf",
+      "toString",
+      "getAttribute",
+      "concat",
+      "match",
+      "toLowerCase",
+      "getOwnPropertyDescriptor",
+      "push",
+      "call"
+    ]
+  }
+]

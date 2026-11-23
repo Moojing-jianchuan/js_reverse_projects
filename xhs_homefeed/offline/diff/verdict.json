@@ -1,0 +1,109 @@
+{
+ "slice": false,
+ "sameVM": true,
+ "offsets": {
+  "page_bc_bytes": 3779,
+  "page_c_bytes": 1233,
+  "installer_c_bytes": 116541,
+  "page_bc_code": {
+   "startByte": 28,
+   "lenBytes": 1622,
+   "endByte": 1650
+  },
+  "page_c_code": {
+   "startByte": 28,
+   "lenBytes": 1125,
+   "endByte": 1153
+  },
+  "installer_c_code": {
+   "startByte": 28,
+   "lenBytes": 94023,
+   "endByte": 94051
+  },
+  "page_bc_const": {
+   "groupCountAtByte": 1650,
+   "groups": 55,
+   "constBytes": 2127
+  },
+  "page_c_const": {
+   "groupCountAtByte": 1153,
+   "groups": 12,
+   "constBytes": 78
+  },
+  "installer_c_const": {
+   "groupCountAtByte": 94051,
+   "groups": 319,
+   "constBytes": 22488
+  },
+  "sliceCandidates": [
+   {
+    "needle": "page_c (整段)",
+    "bytes": 1233,
+    "exactOffsetInInstaller": -1,
+    "longestCommonRun": {
+     "len": 9,
+     "n": 0,
+     "h": 0
+    }
+   },
+   {
+    "needle": "page_bc[1233:] (2546B)",
+    "bytes": 2546,
+    "exactOffsetInInstaller": -1,
+    "longestCommonRun": {
+     "len": 15,
+     "n": 294,
+     "h": 5818
+    }
+   },
+   {
+    "needle": "page_bc[28:] (代码+常量池)",
+    "bytes": 3751,
+    "exactOffsetInInstaller": -1,
+    "longestCommonRun": {
+     "len": 41,
+     "n": 1023,
+     "h": 921
+    }
+   },
+   {
+    "needle": "page_bc (整段)",
+    "bytes": 3779,
+    "exactOffsetInInstaller": -1,
+    "longestCommonRun": {
+     "len": 41,
+     "n": 1051,
+     "h": 921
+    }
+   }
+  ],
+  "pageInner": {
+   "cExactInBc": -1,
+   "cMinusHeaderInBc": -1,
+   "cBodyInBc": -1,
+   "bcPrefixEqualsC": false,
+   "firstDifferingByte": 9,
+   "longestCommonRunBcVsC": {
+    "len": 9,
+    "n": 0,
+    "h": 0
+   }
+  },
+  "longestCommonRunPageBcVsInstaller": {
+   "len": 41,
+   "n": 1051,
+   "h": 921
+  }
+ },
+ "confidence": "证明",
+ "evidence": [
+  "三段共享同一 8 字节 magic \"VTKBBQFM\"（byte0..7 = 56 54 4b 42 42 51 46 4d），且按 mns_code.js 自带 loader 的读取顺序，三段头字段偏移完全一致：u32BE 代码长度@byte24、u16BE 组数@codeEnd、前缀码常量池。",
+  "三段都能被同一份 loader 语义解析到文件末尾：page_bc rest=0B、page_c rest=0B、installer_c rest=0B（0 表示常量池恰好收尾，无残余）。",
+  "用 mns_code.js 解释器的 switch 表反汇编：page_bc 736 条 / 43 种 op，精确落在 codeEnd=1650；installer_c 42826 条 / 64 种 op，精确落在 codeEnd=94051；两者 0 非法 op、0 越界。",
+  "page_c 反汇编在第 32 字节遇到 0x04，该值不在该 switch 表内（同表不可解 → page_c 属另一代 opcode 表）。",
+  "真实 VM 运行（同一份 loader）：installer_c 取指 36789 次、走到 byte 94001/94051，page_bc 取指 168 次、走到 byte 1647/1650，两者都不以 err-209e10（非法 op）结束，只以缺失宿主环境报错停下。",
+  "切片否证：page_c、page_bc[1233:]、page_bc[28:]、page_bc 整段在 installer_c 中的精确偏移均为 -1；page_bc 与 installer_c 的最长公共连续子串仅 41B（位于 bc[1051] ↔ ins[921]），即共用一段代码片段，而非包含关系。",
+  "页内关系：page_c 不在 page_bc 内（整段/-8/-28 三种偏移均 -1），bc 与 c 自 byte 9 起就不同，仅共享 8 字节 magic —— 所以 \"7558 = 2466 + 5092\" 只是 hex 字符计数的巧合，字节层面不成立。",
+  "常量池共享：page_bc 的 55 组里有 33 组与 installer_c 的 319 组逐字节相同（含 base64 编码器整段 JS、32 hex 密钥串），说明同一编译工具链；但程序本身不是同一份。"
+ ]
+}

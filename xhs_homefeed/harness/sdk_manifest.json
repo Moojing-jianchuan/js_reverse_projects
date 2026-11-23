@@ -1,0 +1,30 @@
+{
+  "sdk_runtime.js": {
+    "source": "sec_scripting_resp_181.js",
+    "sourceBytes": 54522,
+    "sourceSha256": "21d6a107a40103c5771093d173ee736baedbe0dabe59609b448909fdbc33aeba",
+    "codeBytes": 54227,
+    "codeSha256": "22cd14aa03df448035f85ee655f22c3e5c73962dee7ecacc83558152cb1ef37b",
+    "codeChars": 54227,
+    "wrapper": {
+      "msg": "成功",
+      "code": 0,
+      "success": true,
+      "secPoisonId": "<SEC_POISON_ID>"
+    }
+  },
+  "sdk_runtime_103.js": {
+    "source": "sec_scripting_resp_103.js",
+    "sourceBytes": 59914,
+    "sourceSha256": "7297c10f0df91a9ecd6b9b0cccb382c2720037d37da5fc089feb6bd4b6cd2dbc",
+    "codeBytes": 59828,
+    "codeSha256": "318341f680bd0ef9925d5d22a23e94431f9723529e454599392b6331dd3d7466",
+    "codeChars": 59813,
+    "wrapper": {
+      "msg": "成功",
+      "code": 0,
+      "success": true,
+      "secPoisonId": null
+    }
+  }
+}

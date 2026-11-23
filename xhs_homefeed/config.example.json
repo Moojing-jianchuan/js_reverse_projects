@@ -1,0 +1,12 @@
+﻿{
+  "channel_id": "homefeed.fashion_v3",
+  "num": 43,
+  "need_num": 18,
+  "image_formats": ["jpg", "webp", "avif"],
+  "signer": "offline",
+  "impersonate": "chrome124",
+  "pages": 1,
+  "delay_ms": 6000,
+  "cookie": "a1=<A1>; web_session=<SESSION>; gid=<GID>; webId=<WEB_ID>; sec_poison_id=<SEC_POISON_ID>; websectiga=<SECTIGA>; xsecappid=xhs-pc-web; webBuild=6.62.0; loadts=<LOADTS>",
+  "x_s_common": "<X_S_COMMON_BASE64>"
+}

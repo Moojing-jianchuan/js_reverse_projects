@@ -1,0 +1,104 @@
+{
+  "report": [
+    {
+      "payload": "scripting_mnsv2",
+      "round": 0,
+      "discovered": {
+        "key": "fbejkbakrbadskfe",
+        "ownerWin": true,
+        "argc": 0,
+        "flag": 1,
+        "row": [
+          24,
+          6,
+          94,
+          0,
+          6
+        ]
+      }
+    },
+    {
+      "payload": "scripting_mnsv2",
+      "final": {
+        "err": "func.apply is not a function",
+        "missingLeft": 0,
+        "stubs": [
+          "fbejkbakrbadskfe"
+        ],
+        "globals": [
+          "onafterprint",
+          "onbeforeprint",
+          "onbeforeunload",
+          "onhashchange",
+          "onlanguagechange",
+          "onmessageerror",
+          "onpagehide",
+          "onpageshow",
+          "onpopstate",
+          "onrejectionhandled",
+          "onunhandledrejection",
+          "onauxclick",
+          "onbeforeinput",
+          "onbeforematch",
+          "onbeforetoggle",
+          "oncanplaythrough",
+          "oncontextlost",
+          "oncontextmenu",
+          "oncontextrestored",
+          "oncuechange",
+          "ondblclick",
+          "ondragenter",
+          "ondragleave",
+          "ondragover",
+          "ondragstart",
+          "ondurationchange",
+          "onformdata",
+          "onkeypress",
+          "onloadeddata",
+          "onloadedmetadata",
+          "onloadstart",
+          "onmousedown",
+          "onmouseenter",
+          "onmouseleave",
+          "onmousemove",
+          "onmouseout",
+          "onmouseover",
+          "onprogress",
+          "onratechange",
+          "onscrollend",
+          "onslotchange",
+          "ontimeupdate",
+          "onvolumechange",
+          "onwebkitanimationend",
+          "ontouchstart",
+          "ontouchend",
+          "ontouchmove",
+          "ontouchcancel",
+          "onpointerover",
+          "onpointerenter",
+          "onpointerdown",
+          "onpointermove",
+          "onpointerrawupdate",
+          "onpointerup",
+          "onpointercancel",
+          "onpointerout",
+          "onpointerleave",
+          "ongotpointercapture",
+          "onlostpointercapture",
+          "locationbar",
+          "personalbar",
+          "scrollbars",
+          "performance",
+          "fbejkbakrbadskfe"
+        ]
+      }
+    }
+  ],
+  "callLog": [
+    {
+      "hook": "fbejkbakrbadskfe",
+      "argc": 0,
+      "argTypes": []
+    }
+  ]
+}

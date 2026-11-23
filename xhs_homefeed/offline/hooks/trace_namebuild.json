@@ -1,0 +1,253 @@
+{
+  "thrown": "func.apply is not a function",
+  "n": 13,
+  "hits": [
+    {
+      "v": "fbej",
+      "a": "fbe",
+      "b": "j",
+      "ops": [
+        1,
+        0,
+        6,
+        42
+      ],
+      "row": [
+        8,
+        1,
+        0,
+        6,
+        42
+      ],
+      "pc": 47
+    },
+    {
+      "v": "fbejk",
+      "a": "fbej",
+      "b": "k",
+      "ops": [
+        1,
+        0,
+        6,
+        43
+      ],
+      "row": [
+        8,
+        1,
+        0,
+        6,
+        43
+      ],
+      "pc": 48
+    },
+    {
+      "v": "fbejkb",
+      "a": "fbejk",
+      "b": "b",
+      "ops": [
+        1,
+        0,
+        6,
+        49
+      ],
+      "row": [
+        8,
+        1,
+        0,
+        6,
+        49
+      ],
+      "pc": 49
+    },
+    {
+      "v": "fbejkba",
+      "a": "fbejkb",
+      "b": "a",
+      "ops": [
+        1,
+        0,
+        6,
+        36
+      ],
+      "row": [
+        8,
+        1,
+        0,
+        6,
+        36
+      ],
+      "pc": 50
+    },
+    {
+      "v": "fbejkbak",
+      "a": "fbejkba",
+      "b": "k",
+      "ops": [
+        1,
+        0,
+        6,
+        43
+      ],
+      "row": [
+        8,
+        1,
+        0,
+        6,
+        43
+      ],
+      "pc": 51
+    },
+    {
+      "v": "fbejkbakr",
+      "a": "fbejkbak",
+      "b": "r",
+      "ops": [
+        1,
+        0,
+        6,
+        29
+      ],
+      "row": [
+        8,
+        1,
+        0,
+        6,
+        29
+      ],
+      "pc": 52
+    },
+    {
+      "v": "fbejkbakrb",
+      "a": "fbejkbakr",
+      "b": "b",
+      "ops": [
+        1,
+        0,
+        6,
+        49
+      ],
+      "row": [
+        8,
+        1,
+        0,
+        6,
+        49
+      ],
+      "pc": 53
+    },
+    {
+      "v": "fbejkbakrba",
+      "a": "fbejkbakrb",
+      "b": "a",
+      "ops": [
+        1,
+        0,
+        6,
+        36
+      ],
+      "row": [
+        8,
+        1,
+        0,
+        6,
+        36
+      ],
+      "pc": 54
+    },
+    {
+      "v": "fbejkbakrbad",
+      "a": "fbejkbakrba",
+      "b": "d",
+      "ops": [
+        1,
+        0,
+        6,
+        38
+      ],
+      "row": [
+        8,
+        1,
+        0,
+        6,
+        38
+      ],
+      "pc": 55
+    },
+    {
+      "v": "fbejkbakrbads",
+      "a": "fbejkbakrbad",
+      "b": "s",
+      "ops": [
+        1,
+        0,
+        6,
+        37
+      ],
+      "row": [
+        8,
+        1,
+        0,
+        6,
+        37
+      ],
+      "pc": 56
+    },
+    {
+      "v": "fbejkbakrbadsk",
+      "a": "fbejkbakrbads",
+      "b": "k",
+      "ops": [
+        1,
+        0,
+        6,
+        43
+      ],
+      "row": [
+        8,
+        1,
+        0,
+        6,
+        43
+      ],
+      "pc": 57
+    },
+    {
+      "v": "fbejkbakrbadskf",
+      "a": "fbejkbakrbadsk",
+      "b": "f",
+      "ops": [
+        1,
+        0,
+        6,
+        39
+      ],
+      "row": [
+        8,
+        1,
+        0,
+        6,
+        39
+      ],
+      "pc": 58
+    },
+    {
+      "v": "fbejkbakrbadskfe",
+      "a": "fbejkbakrbadskf",
+      "b": "e",
+      "ops": [
+        1,
+        0,
+        6,
+        28
+      ],
+      "row": [
+        8,
+        1,
+        0,
+        6,
+        28
+      ],
+      "pc": 59
+    }
+  ]
+}

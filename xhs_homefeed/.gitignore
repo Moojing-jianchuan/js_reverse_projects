@@ -1,0 +1,13 @@
+﻿# 本地运行产物与凭据，不入库
+config.json
+signer/page_state.json
+signer/out_x3.txt
+samples/
+out/
+prof/
+nodecheck/
+harness/node_modules/
+harness/out/
+**/__pycache__/
+*.log
+test_pdd.py
