@@ -11,6 +11,7 @@ Web 逆向 / 前端签名 / 风控对抗的项目集合。**每个目录一个�
 | 项目 | 目标站点 | 技术特征 | 状态 | 入口 |
 |---|---|---|---|---|
 | [`eo_captcha_reverse`](./eo_captcha_reverse/) | blog.51cto.com（腾讯 EdgeOne / 天御 TEOCaptcha） | JSVMP + **逐会话换 key** 的 XTEA + 服务端综合分校验 | ✅ **纯离线通过**（`errorCode=0`，无浏览器） | [README](./eo_captcha_reverse/README.md) · [方案](./eo_captcha_reverse/src/SOLUTION_FINAL.md) |
+| [`jd_h5st`](./jd_h5st/) | www.jd.com（首页商品 feed） | **h5st 5.3** 十段签名 + JSVMP + 环境 JSON 段自定义编码 | ✅ **纯协议 9 页 / 217 条**（无浏览器常驻） | [README](./jd_h5st/README.md) · [方案](./jd_h5st/REPORT.md) |
 | [`zhipin_reverse`](./zhipin_reverse/) | zhipin.com（BOSS 直聘） | `security-js` JSVMP → `__zp_stoken__` | 有结论文档 | [README](./zhipin_reverse/README.md) |
 | [`aliVal`](./aliVal/) | tool.manmanbuy.com（阿里 FeiLin 拼图验证码） | 拼图轨迹 + `btoa`/AES 载荷 | 分析中 | 项目内文档 |
 | [`slider_captcha`](./slider_captcha/) | tool.manmanbuy.com | 滑块/拼图求解 | `solve.py` | — |
@@ -47,6 +48,31 @@ node scripts/e76_online_vm.mjs    # 单次；退出码 0=通过 3=key失败 2=ve
 ```
 
 目录：`scripts/`（生产代码）· `tools/tdc_key3.mjs`（key 提取）· `src/`（过程文档）· `samples/`（代表性样本）· `experiments/`（一次性探针）
+
+### jd_h5st —— 京东 h5st 5.3（★ 纯协议收口）
+
+**结果**：`functionId=pc_home_feed` 纯协议分页成功，**9 页 / 217 条商品**（SKU 全去重），全程无浏览器常驻。
+
+**链路**：jsdom 补环境跑站点原 SDK 出 10 段 h5st（不重写算法）→ 本地签名服务 → `curl_cffi` 仿真 TLS 指纹 + **强制 UA 与签名一致** → 分页采集。
+
+**四个关键结论**：
+
+1. **403 的最后一公里不是算法，而是「请求头 UA 必须与签名内嵌 UA 一致」**。同一份完全合法的签名值：页面内 `fetch` 200 / 进程外 403 / `curl_cffi` 六种 TLS 档位全 403 / **UA 对齐后 200**。TLS 指纹是必要条件但不充分。
+2. **token 族别由服务端下发的算法块决定**（`localStorage` 里约 401 字符、按指纹键控）：有它才是 `tk03…`（认可），没有则 `tk06…`（被拒）。外部注入 `_token` 无效，只能灌算法块。
+3. **`PSign.signSync()` 返回值自带 `_stk`** —— SDK 自报签名字段序，省掉大半插桩。
+4. **环境段 = 自定义 base64(缩进 JSON)**。18 个字段来源用「数量扰动」实测（如 `head`/`body` 的 `childElementCount`，必须用真实 DOM 元素凑数）。`canvas`/`webglFp` **服务端不校验**，为它们装 GPU 渲染是无效投入。
+
+**两个易踩的坑**：商品标题就是 `feedList[i].t`（用「键名含 name/title」过滤会整体漏掉）；未消费的签名值会触发风控，且连续约 9 页有速率门限。
+
+**快速开始**
+
+```bash
+node src/signsrv_final.mjs                                  # 终端 1：本地签名服务
+python src/collect_final.py --pages 1-8 --delay 2.5         # 终端 2：纯协议采集
+```
+
+目录：`src/`（签名器 + 采集器 + 探针）· `data/`（采集结果）· `REPORT.md`（§一~§十七 完整取证链）。
+`captures/`（真实 Cookie/eid/已签名请求）、`artifacts/`（站点 SDK 副本）不入库。
 
 ### zhipin_reverse —— BOSS 直聘 `__zp_stoken__`
 
