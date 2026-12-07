@@ -1,0 +1,1 @@
+{"name":"jd-h5st","version":"1.0.0","private":true,"type":"module","scripts":{"sign":"node src/signer.mjs"},"dependencies":{"jsdom":"^29.1.1"}}

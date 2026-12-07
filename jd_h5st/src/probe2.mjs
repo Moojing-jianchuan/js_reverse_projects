@@ -1,0 +1,11 @@
+﻿import { readFileSync } from "node:fs";
+const UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0";
+const UUID="76161171.1796397277381734523038.1796397277.1796397277.1796397277.1";
+const t=process.argv[2], body=process.argv[3], h5st=process.argv[4];
+const ck=readFileSync("captures/cookie_jd.txt","utf8").trim();
+const qs=new URLSearchParams({appid:"www-jd-com",client:"pc",clientVersion:"1.0.0",t,uuid:UUID,body,functionId:"pc_home_feed",h5st,"x-api-eid-token":"",loginType:"3"});
+const url="https://api.m.jd.com/?"+qs.toString();
+const r=await fetch(url,{headers:{"User-Agent":UA,accept:"application/json, text/plain, */*","accept-language":"zh-CN,zh;q=0.8",referer:"https://www.jd.com/","x-referer-page":"https://www.jd.com/",cookie:ck}});
+const txt=await r.text();
+console.log("HTTP",r.status,"bytes",txt.length);
+console.log("HEAD",txt.slice(0,300));

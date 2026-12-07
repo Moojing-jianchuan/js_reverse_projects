@@ -1,0 +1,15 @@
+﻿import { readFileSync } from "node:fs";
+const raw = readFileSync("captures/browser_linux.txt","utf8").trim();
+const p = raw.split("|");
+const bEnv = JSON.parse(p[3]);
+bEnv.availLeft = 66; bEnv.availTop = 32; bEnv.headChild = 43; bEnv.bodyChild = 29; bEnv.canvasLen = 582;
+import { createSigner } from "./signer.mjs";
+const s = createSigner({ ua: bEnv.ua, profile: bEnv });
+const seg = String(s.signSync({appid:"www-jd-com",client:"pc",clientVersion:"1.0.0",functionId:"pc_home_feed",body:p[1],t:Number(p[0])}).h5st).split(";");
+const b = p[2].split(";")[7], o = seg[7];
+let k=0; const n=Math.min(b.length,o.length);
+while(k<n && b[k]===o[k]) k++;
+console.log("浏览器 seg8 len=", b.length, " 离线 len=", o.length);
+console.log("共同前缀 =", k, "/", n);
+console.log("浏览器:", b.slice(Math.max(0,k-14), k+30));
+console.log("离线  :", o.slice(Math.max(0,k-14), k+30));

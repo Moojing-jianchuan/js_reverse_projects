@@ -1,0 +1,18 @@
+﻿import { readFileSync } from "node:fs";
+const raw = readFileSync("captures/browser_linux.txt","utf8").trim();
+const p = raw.split("|");
+const creds = JSON.parse(readFileSync("captures/creds.json","utf8"));
+const bEnv = JSON.parse(p[3]);
+Object.assign(bEnv, { availLeft:66, availTop:32, headChild:43, bodyChild:29, canvasLen:582 });
+const { createSigner } = await import("./signer.mjs");
+const s = createSigner({ ua: bEnv.ua, profile: bEnv, fingerprint: creds.fp, token: creds.token, appId: creds.appId });
+const seg = String(s.signSync({appid:"www-jd-com",client:"pc",clientVersion:"1.0.0",functionId:"pc_home_feed",body:p[1],t:Number(p[0])}).h5st).split(";");
+const bs = p[2].split(";");
+console.log("seg2 浏览器=", bs[1], " 离线=", seg[1]);
+console.log("seg4 一致 =", bs[3]===seg[3]);
+const b = bs[7], o = seg[7];
+let k=0; const n=Math.min(b.length,o.length);
+while(k<n && b[k]===o[k]) k++;
+console.log("seg8: 浏览器 len=", b.length, " 离线 len=", o.length, " 共同前缀=", k, "/", n);
+console.log("浏览器:", b.slice(Math.max(0,k-14), k+30));
+console.log("离线  :", o.slice(Math.max(0,k-14), k+30));

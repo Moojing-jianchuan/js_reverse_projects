@@ -1,0 +1,11 @@
+﻿const s = require("fs").readFileSync("js-security-v3-rac.js","utf8");
+const dec = (str) => { let o="",i=0; while(i<str.length){ const c=str.charCodeAt(i++); if(c>63) o+=String.fromCharCode(c^25); else if(c===35) o+=str.charAt(i++); else o+=String.fromCharCode(c);} return o; };
+const set = new Map();
+for (const m of s.matchAll(/_4xocz\("([^"]*)"\)/g)) set.set(dec(m[1]), 1);
+const words=[...set.keys()];
+const hit = (re) => words.filter(w=>re.test(w));
+console.log("总字符串数:", words.length);
+console.log("\n【图形相关】:");
+console.log(hit(/getContext|readPixels|webgl|canvas|OffscreenCanvas|toDataURL|getImageData|getParameter|getExtension/i).join(" | ") || "(无)");
+console.log("\n【标签/种子相关】:");
+console.log(hit(/pLabel|label|seed|bu1[0-9]|bu[3-8]/i).slice(0,40).join(" | ") || "(无)");
